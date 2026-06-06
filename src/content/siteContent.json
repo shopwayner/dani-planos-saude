@@ -1,0 +1,271 @@
+{
+  "brand": "Dani Planos de Saúde",
+  "settings": {
+    "seoTitle": "Dani Planos de Saúde | Consultoria em Vitória",
+    "seoDescription": "Consultoria especializada para encontrar planos de saúde individuais, familiares, empresariais e MEI/CNPJ em Vitória e no Espírito Santo.",
+    "favicon": "/favicon.svg",
+    "primaryColor": "#075cc4",
+    "secondaryColor": "#009b56",
+    "whatsappColor": "#009b56",
+    "footerColor": "#05266a",
+    "legalText": "Planos, preços, carências e coberturas podem variar conforme perfil do cliente, região, operadora e condições comerciais vigentes."
+  },
+  "header": {
+    "brandStrong": "Dani",
+    "brandText": "Planos de Saúde",
+    "ariaLabel": "Dani Planos de Saúde",
+    "menuItems": [
+      { "id": "inicio", "label": "Início", "href": "#inicio", "order": 1, "active": true },
+      { "id": "planos", "label": "Planos", "href": "#planos", "order": 2, "active": true },
+      { "id": "beneficios", "label": "Benefícios", "href": "#beneficios", "order": 3, "active": true },
+      { "id": "duvidas", "label": "Dúvidas", "href": "#duvidas", "order": 4, "active": true },
+      { "id": "contato", "label": "Contato", "href": "#contato", "order": 5, "active": true }
+    ],
+    "whatsappButtonText": "Cotação pelo WhatsApp",
+    "whatsappMessage": "Olá, Dani! Vim pelo site e quero uma cotação de plano de saúde."
+  },
+  "contact": {
+    "whatsapp": "(27) 99266-5961",
+    "whatsappRaw": "5527992665961",
+    "instagram": "@dani.planosdesaudevitoria",
+    "instagramHandle": "@dani.planosdesaudevitoria",
+    "instagramUrl": "https://www.instagram.com/dani.planosdesaudevitoria?igsh=bDQ4bzc1czdld2wy",
+    "coverage": "Vitória e todo o Espírito Santo",
+    "hours": "Segunda a sexta, das 8h às 18h",
+    "finalCtaTitle": "Ainda tem dúvidas?",
+    "finalCtaText": "Fale agora com a Dani no WhatsApp!",
+    "finalCtaButton": "Quero minha cotação agora"
+  },
+  "hero": {
+    "title": "Planos de saúde com atendimento personalizado em Vitória",
+    "text": "Eu sou a Dani, consultora especializada em ajudar você, sua família ou sua empresa a encontrar o plano ideal, com o melhor custo-benefício e cobertura completa.",
+    "badge": "Consultoria especializada",
+    "primaryButtonText": "Solicitar cotação agora",
+    "primaryButtonMessage": "Olá, Dani! Vim pelo site e quero uma cotação de plano de saúde.",
+    "secondaryButtonText": "Ver opções de planos",
+    "secondaryButtonHref": "#planos",
+    "trustAvatars": "D P S",
+    "trustStars": "★★★★★",
+    "trustText": "Mais de 500 clientes atendidos com sucesso",
+    "photoAlt": "Dani, consultora de planos de saúde"
+  },
+  "media": {
+    "heroPhoto": "/images/foto-dani.jpg"
+  },
+  "operators": [
+    { "id": "unimed", "name": "Unimed", "logo": "", "order": 1, "active": true },
+    { "id": "samp", "name": "São Bernardo Samp", "logo": "", "order": 2, "active": true },
+    { "id": "bradesco", "name": "Bradesco Saúde", "logo": "", "order": 3, "active": true },
+    { "id": "nova-saude", "name": "Nova Saúde", "logo": "", "order": 4, "active": true }
+  ],
+  "planTypesSection": {
+    "title": "Tipos de planos"
+  },
+  "planTypes": [
+    {
+      "id": "individual",
+      "name": "Individual",
+      "summary": "Ideal para quem busca cuidado e proteção para o dia a dia.",
+      "details": "Planos para uma pessoa, com cobertura conforme rede, região, faixa etária e tipo de acomodação. A Dani compara opções para encontrar o melhor equilíbrio entre preço, atendimento e hospitais.",
+      "icon": "stethoscope",
+      "color": "green",
+      "order": 1,
+      "active": true,
+      "buttonText": "Ver planos",
+      "modalTitle": "Plano Individual",
+      "whatsappButtonText": "Cotar plano individual",
+      "whatsappMessage": "Olá, Dani! Vim pelo site e quero uma cotação de plano de saúde.\n\nTipo de plano: Individual"
+    },
+    {
+      "id": "familiar",
+      "name": "Familiar",
+      "summary": "Planos para você e sua família com coberturas completas.",
+      "details": "Opções para titulares e dependentes, facilitando a organização da saúde da família em um único contrato e com orientação para escolher rede, carências e coparticipação.",
+      "icon": "users",
+      "color": "blue",
+      "order": 2,
+      "active": true,
+      "buttonText": "Ver planos",
+      "modalTitle": "Plano Familiar",
+      "whatsappButtonText": "Cotar plano familiar",
+      "whatsappMessage": "Olá, Dani! Vim pelo site e quero uma cotação de plano de saúde.\n\nTipo de plano: Familiar"
+    },
+    {
+      "id": "empresarial",
+      "name": "Empresarial",
+      "summary": "Soluções para empresas de todos os portes e colaboradores.",
+      "details": "Planos para CNPJ com possibilidades a partir de poucas vidas, condições comerciais competitivas e suporte para entender regras de adesão, rede credenciada e carências.",
+      "icon": "building",
+      "color": "purple",
+      "order": 3,
+      "active": true,
+      "buttonText": "Ver planos",
+      "modalTitle": "Plano Empresarial",
+      "whatsappButtonText": "Cotar plano empresarial",
+      "whatsappMessage": "Olá, Dani! Vim pelo site e quero uma cotação de plano de saúde.\n\nTipo de plano: Empresarial"
+    },
+    {
+      "id": "mei-cnpj",
+      "name": "MEI / CNPJ",
+      "summary": "Planos sob medida para MEIs, autônomos e pequenas empresas.",
+      "details": "Alternativas empresariais para quem possui MEI ou CNPJ ativo, com análise de custo-benefício e orientação sobre documentação e inclusão de vidas.",
+      "icon": "shield",
+      "color": "orange",
+      "order": 4,
+      "active": true,
+      "buttonText": "Ver planos",
+      "modalTitle": "Plano MEI / CNPJ",
+      "whatsappButtonText": "Cotar plano MEI / CNPJ",
+      "whatsappMessage": "Olá, Dani! Vim pelo site e quero uma cotação de plano de saúde.\n\nTipo de plano: MEI / CNPJ"
+    }
+  ],
+  "benefitsSection": {
+    "title": "Por que contratar com a Dani?"
+  },
+  "benefits": [
+    { "id": "comparacao", "title": "Comparação de planos", "description": "Análise imparcial das melhores opções para você economizar.", "icon": "search", "order": 1, "active": true },
+    { "id": "humanizado", "title": "Atendimento humanizado", "description": "Escuta ativa e suporte em todas as etapas da escolha.", "icon": "heart", "order": 2, "active": true },
+    { "id": "cobertura", "title": "Entendo sua cobertura", "description": "Explicação clara sobre rede, carências e benefícios.", "icon": "shield", "order": 3, "active": true },
+    { "id": "cotacao", "title": "Cotação rápida", "description": "Processo ágil para você receber sua proposta.", "icon": "zap", "order": 4, "active": true },
+    { "id": "suporte", "title": "Suporte na contratação", "description": "Acompanhamento completo até a ativação do plano.", "icon": "message", "order": 5, "active": true }
+  ],
+  "featuredPlansSection": {
+    "title": "Planos em destaque"
+  },
+  "featuredPlans": [
+    {
+      "id": "meridional-norte",
+      "image": "/images/planos/meridional-norte-es.jpg",
+      "altText": "Banner Meridional Saúde Norte do Espírito Santo",
+      "active": true,
+      "order": 1,
+      "title": "Norte do Espírito Santo",
+      "subtitle": "Grupo de Municípios",
+      "operator": "Meridional Saúde",
+      "plan": "Plano Light Enfermaria",
+      "price": "A partir de R$ 167,95",
+      "ageRange": "0 a 43 anos",
+      "minimumLives": "1 vida ou mais",
+      "benefits": ["44 a 58 anos: R$ 404,75", "59 ou mais: R$ 971,41", "Com coparticipação", "Grupo de Municípios"],
+      "hospitals": ["Meridional São Mateus"],
+      "buttonText": "Cotar este plano",
+      "buttonAction": "whatsapp",
+      "whatsappMessage": "Olá, Dani! Vim pelo site e quero uma cotação do plano Meridional Norte do Espírito Santo.",
+      "startDate": "",
+      "endDate": "",
+      "campaignNote": ""
+    },
+    {
+      "id": "unimed-vitoria",
+      "image": "/images/planos/unimed-empresarial-es.jpg",
+      "altText": "Banner Unimed Empresarial Espírito Santo",
+      "active": true,
+      "order": 2,
+      "title": "Plano de Saúde Empresarial Espírito Santo",
+      "subtitle": "Somente para CNPJ/MEI",
+      "operator": "Unimed Vitória",
+      "plan": "Plano Grupo de Municípios",
+      "price": "R$ 222,93",
+      "ageRange": "0 a 43 anos",
+      "minimumLives": "A partir de 01 vida",
+      "benefits": ["Carência zero para consultas e exames", "Somente para CNPJ/MEI", "Com coparticipação"],
+      "hospitals": ["Santa Paula", "São Camilo", "São Francisco", "Santa Casa de Vitória", "Evangélico"],
+      "buttonText": "Cotar este plano",
+      "buttonAction": "whatsapp",
+      "whatsappMessage": "Olá, Dani! Vim pelo site e quero uma cotação do plano Unimed Empresarial Espírito Santo.",
+      "startDate": "",
+      "endDate": "",
+      "campaignNote": ""
+    },
+    {
+      "id": "samp-empresarial",
+      "image": "/images/planos/samp-empresarial-es.jpg",
+      "altText": "Banner São Bernardo Samp Empresarial Espírito Santo",
+      "active": true,
+      "order": 3,
+      "title": "Espírito Santo",
+      "subtitle": "Plano Empresarial",
+      "operator": "São Bernardo Samp",
+      "plan": "Plano Way Enfermaria",
+      "price": "A partir de R$ 210,53",
+      "ageRange": "0 a 43 anos",
+      "minimumLives": "1 vida ou mais",
+      "benefits": ["Carência zero para consultas e exames", "Sem coparticipação nas clínicas e PA próprio", "Rede empresarial Espírito Santo"],
+      "hospitals": ["Meridional Serra", "Evangélico", "Hospital Santa Rita", "Rio Doce Hospital"],
+      "buttonText": "Cotar este plano",
+      "buttonAction": "whatsapp",
+      "whatsappMessage": "Olá, Dani! Vim pelo site e quero uma cotação do plano São Bernardo Samp Empresarial.",
+      "startDate": "",
+      "endDate": "",
+      "campaignNote": ""
+    },
+    {
+      "id": "estudantil",
+      "image": "/images/planos/plano-estudantil.jpg",
+      "altText": "Banner Plano de Saúde Estudantil",
+      "active": true,
+      "order": 4,
+      "title": "Plano de Saúde Estudantil",
+      "subtitle": "Carência zero para consultas e exames simples",
+      "operator": "São Bernardo Samp e Select Adesão",
+      "plan": "Opções estudantis",
+      "price": "A partir de R$ 295,45",
+      "ageRange": "De 08 a 18 anos",
+      "minimumLives": "1 vida ou mais",
+      "benefits": ["São Bernardo Samp Way Enfermaria: A partir de R$ 295,45", "Select Adesão 100 Enfermaria: A partir de R$ 354,87", "Carência zero para consultas e exames simples em ambas as operadoras"],
+      "hospitals": [],
+      "buttonText": "Cotar este plano",
+      "buttonAction": "whatsapp",
+      "whatsappMessage": "Olá, Dani! Vim pelo site e quero uma cotação do Plano de Saúde Estudantil.",
+      "startDate": "",
+      "endDate": "",
+      "campaignNote": ""
+    }
+  ],
+  "quoteForm": {
+    "title": "Solicite sua cotação personalizada",
+    "namePlaceholder": "Nome completo",
+    "whatsappPlaceholder": "WhatsApp",
+    "cityPlaceholder": "Cidade",
+    "planTypePlaceholder": "Tipo de plano",
+    "planTypeOptions": ["Individual", "Familiar", "Empresarial", "MEI / CNPJ"],
+    "livesPlaceholder": "Quantidade de vidas",
+    "lifeOptions": ["1 vida", "2 vidas", "3 vidas", "4 vidas ou mais"],
+    "emailPlaceholder": "E-mail opcional",
+    "emptyEmailText": "Não informado",
+    "buttonText": "Receber cotação",
+    "privacyText": "Não coletamos CPF, dados médicos ou informações sensíveis.",
+    "whatsappMessageTemplate": "Olá, Dani! Vim pelo site e quero uma cotação de plano de saúde.\n\nNome: {nome}\nWhatsApp: {whatsapp}\nCidade: {cidade}\nTipo de plano: {tipo}\nQuantidade de vidas: {vidas}\nE-mail: {email}\n\nAguardo seu contato."
+  },
+  "contactCard": {
+    "title": "Fale com a Dani",
+    "whatsappLabel": "WhatsApp",
+    "instagramLabel": "Instagram",
+    "coverageLabel": "Atendimento",
+    "hoursLabel": "Horário"
+  },
+  "faqSection": {
+    "title": "Dúvidas frequentes"
+  },
+  "faq": [
+    { "id": "melhor-plano", "question": "Qual o melhor plano de saúde para mim?", "answer": "Depende da sua cidade, idade, quantidade de vidas, rede desejada e orçamento. A Dani compara as opções e indica os caminhos mais adequados para o seu perfil.", "order": 1, "active": true },
+    { "id": "carencia", "question": "Qual é o prazo de carência dos planos?", "answer": "As carências variam conforme operadora, tipo de contrato e condições comerciais. Em alguns planos empresariais pode haver carência reduzida ou zero para consultas e exames.", "order": 2, "active": true },
+    { "id": "coparticipacao", "question": "Qual a diferença entre plano com e sem coparticipação?", "answer": "No plano com coparticipação, você paga uma mensalidade e uma taxa quando usa determinados serviços. No plano sem coparticipação, a mensalidade tende a ser maior, mas sem essa taxa por uso.", "order": 3, "active": true },
+    { "id": "dependentes", "question": "Posso incluir dependentes no plano?", "answer": "Sim, muitos planos permitem dependentes. As regras variam por operadora e tipo de contrato, por isso a cotação deve considerar a composição completa das vidas.", "order": 4, "active": true }
+  ],
+  "finalCta": {
+    "title": "Ainda tem dúvidas?",
+    "text": "Fale agora com a Dani no WhatsApp!",
+    "buttonText": "Quero minha cotação agora",
+    "whatsappMessage": "Olá, Dani! Vim pelo site e quero uma cotação de plano de saúde."
+  },
+  "footer": {
+    "brand": "Dani Planos de Saúde",
+    "description": "Consultoria especializada em planos de saúde para você, sua família e sua empresa.",
+    "whatsapp": "(27) 99266-5961",
+    "instagram": "@dani.planosdesaudevitoria",
+    "legalText": "Planos, preços, carências e coberturas podem variar conforme perfil do cliente, região, operadora e condições comerciais vigentes.",
+    "copyright": "Todos os direitos reservados."
+  },
+  "legal": "Planos, preços, carências e coberturas podem variar conforme perfil do cliente, região, operadora e condições comerciais vigentes."
+}

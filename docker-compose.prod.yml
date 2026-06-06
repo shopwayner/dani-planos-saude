@@ -1,0 +1,14 @@
+services:
+  dani-planos-saude:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_SUPABASE_URL: ${VITE_SUPABASE_URL}
+        VITE_SUPABASE_ANON_KEY: ${VITE_SUPABASE_ANON_KEY}
+        VITE_CONTENT_JSON_URL: ${VITE_CONTENT_JSON_URL}
+    image: dani-planos-saude:latest
+    container_name: dani-planos-saude
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8084:80"
